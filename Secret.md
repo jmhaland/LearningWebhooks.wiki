@@ -1,1 +1,1 @@
-After updating secret you can't resend a previous message.
+Even after updating secret you can still redeliver a previous webhook message.
