@@ -1,0 +1,1 @@
+After updating secret you can't resend a previous message.
